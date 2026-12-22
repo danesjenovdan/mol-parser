@@ -6,4 +6,4 @@ resources:
 images:
   - name: parlaparser-ljubljana
     newName: rg.fr-par.scw.cloud/djnd/parlaparser-ljubljana
-    newTag: 'f7f21e3cfec9f44ef5134b4ebffc89df42ccb098'
+    newTag: 'a14a46604b711224bcb12fa21e6e7b20a4b7ba92'
